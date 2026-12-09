@@ -1,0 +1,7 @@
+
+#deployments
+kubectl get deployments
+kubectl delete pods,deployments,services --all
+#ingress
+
+kubectl get all -n  ingress-nginx
